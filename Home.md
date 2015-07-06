@@ -1,1 +1,2 @@
-Welcome to the open-fda wiki!
+
+The purpose of this application to for patients to enter the medications they are taking and to review events that have occurred against the medicine.  In this way, they can have a more informed conversation with their doctors on the effects and dangers of their medicine.   
